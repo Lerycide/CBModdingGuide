@@ -1,6 +1,6 @@
 ---
-id: introduction
 title: Introduction
+layout: home
 ---
 
 This guide is mainly catered towards creating new content (specifically adding new maps/areas/rooms to explore) along with some extra things you can add to them, though some of the concepts discussed here can also carry over to general modding principles. In particular, this is catered towards guiding newer modders towards the unofficial modding jam that I host. We'll limit the scope of this guide mainly to focus on foundations and ideas rather than getting lost in the details regarding implementation. No coding knowledge is required to follow along.
