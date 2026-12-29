@@ -5,4 +5,6 @@ url: https://lerycide.github.io/CBModdingGuide
 nav_enabled: true
 color_scheme: dark
 
-
+callouts:
+  highlight:
+    color: blue
