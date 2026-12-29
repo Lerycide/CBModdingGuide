@@ -1,6 +1,8 @@
 ---
 id: your-first-room
 title: Your First Room
+layout: default
+nav_order: -1
 ---
 
 # Your First Room
@@ -140,7 +142,7 @@ Finally, we want to set up the warp to move from the player room to `InteriorRoo
 
 Now that the loop is complete, we can test it out by going to the player home scene. Interact with the orb thing that appears. If it doesn't show up, walk out of the player home and then back in.
 
-Congratulations, you just finished your very first room! Head on over to [the next section](YourSecondRoom.md) and we'll do something about that very blank `CaveRoom` we just made.
+Congratulations, you just finished your very first room! Head on over to [the next section](YourSecondRoom) and we'll do something about that very blank `CaveRoom` we just made.
 
 ### Exporting the mod (optional)
 

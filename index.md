@@ -1,6 +1,8 @@
 ---
 title: Introduction
 layout: home
+layout: default
+nav_order: 0
 ---
 
 This guide is mainly catered towards creating new content (specifically adding new maps/areas/rooms to explore) along with some extra things you can add to them, though some of the concepts discussed here can also carry over to general modding principles. In particular, this is catered towards guiding newer modders towards the unofficial modding jam that I host. We'll limit the scope of this guide mainly to focus on foundations and ideas rather than getting lost in the details regarding implementation. No coding knowledge is required to follow along.
@@ -30,4 +32,4 @@ Since we'll be focusing on adding new things into the game rather than editing a
 
 >Optionally, you might want to keep save files separated, especially since opening any save file via the editor will mark it as cheated.  Go to Project > Project Settings > General > Config and set *Custom User Dir Name* to something. The game will now read save files from that folder, so you can copy over save files as necessary. Check the following link [from the wiki](https://wiki.cassettebeasts.com/wiki/Modding:Mod_User_Guide#Backing_up_save_files) regarding finding where the save files are stored.
 
-Now that everything is set up, we can start off with adding new content. In [the next section](YourFirstRoom.md) we'll walk you through creating your very first new map/room/area.
+Now that everything is set up, we can start off with adding new content. In [the next section](YourFirstRoom) we'll walk you through creating your very first new map/room/area.

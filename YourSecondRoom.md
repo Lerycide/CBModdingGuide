@@ -1,6 +1,8 @@
 ---
 id: your-second-room
 title: Your Second Room
+layout: default
+nav_order: -2
 ---
 
 # Your Second Room
@@ -12,7 +14,7 @@ Now that you're got some experience, let's try to explore some other concepts an
 * Wired puzzles
 * Adding spawners
 
-If you haven't done [the previous tutorial](YourFirstRoom.md) yet, I would suggest doing so, since this guide assumes some things that were already established. This time let's try to modify the very empty `CaveRoom.tscn` we made previously. For consstency sake I'll name the root node `CaveRoom`.
+If you haven't done [the previous tutorial](YourFirstRoom) yet, I would suggest doing so, since this guide assumes some things that were already established. This time let's try to modify the very empty `CaveRoom.tscn` we made previously. For consstency sake I'll name the root node `CaveRoom`.
 
 ## Gridmaps Part 2
 
@@ -147,4 +149,4 @@ For this example, I will use `cave.ogg` for both musics, the background as `Batt
 
 Playtest it by running the scene, dropping level scaling in-game to Disabled, and then fight the Terracooka that spawn. Since this is a wild encounter, their levels can be offset from the value we set, but it should be close to *Battle Level*.
 
-The cave is somewhat sparse though, and is basically just a straight path to the exit. In [the next section](YourFirstCutscene.md), we'll try to make our first cutscene, the manual way, and cover a lot about this.
+The cave is somewhat sparse though, and is basically just a straight path to the exit. In [the next section](YourFirstCutscene), we'll try to make our first cutscene, the manual way, and cover a lot about this.
