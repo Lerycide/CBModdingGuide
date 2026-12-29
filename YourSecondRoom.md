@@ -140,7 +140,7 @@ The last one is all the way at the bottom, under the Monster Spawner subheading.
 * *Weight*, which affects how often the monster spawns relative to other monsters in the spawn pool. The true probability is this weight divided by the sum of all weight values, but whether or not they have an oveworld spawn profile will affect this.
 * *Hour Min* and *Hour Max* applies restrictions on when the monster can spawn. Setting it to default values means the monster can spawn at any time of the day. 
 
-As an example, I'll make it so that only Trapwurm and Picksie can spawn. Set *Num Species* to 2 since there are only 2 of them. For species 0, use `terracooka.tres`, `Terracooka.tscn` respectively. And on species 1, use `picksie.tres` for monster form and and leave world monster blank, by right click > Clear.
+As an example, I'll make it so that only Terracooka and Picksie can spawn. Set *Num Species* to 2 since there are only 2 of them. For species 0, use `terracooka.tres`, `Terracooka.tscn` respectively. And on species 1, use `picksie.tres` for monster form and and leave world monster blank, by right click > Clear.
 
 If you want to add new spawners, duplicate the spawner node we just made, move it somewhere else, and then reshape the box.
 
