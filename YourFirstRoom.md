@@ -117,7 +117,7 @@ Let's change up our NPC's appearance. over in the inspector, under World Human L
 
 {: .highlight } 
 
-> Check the NPCs page to learn more about tinkering with NPCs, as I made a script you can add in to make it so the colors update in real time in the editor.
+> Check [this page](DisplayNPCColors) regarding having colors update in real time in the editor.
 
 Time to make this NPC do something. Since we're just learning the basics for now, we'll use a built-in template to achieve this. While doing so limits what we can do, using them helps a lot with streamlining NPCs who don't need complex behavior. So, for this guide, let's make this NPC give an item when we talk to them. In the file system dock, search for `MerchantNPCBehavior.tscn` and add it into the scene as a child of this NPC node. Notice how, upon placing, this node is already named `InteractionBehavior`. Over on the inspector, set a unique ID so that this NPC will only give this item the first time we interact with them. A suggested format would be based on your mod's id and an identifier that you can easily understand, like `modname_interior_room_gift_npc`.
 
