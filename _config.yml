@@ -1,6 +1,8 @@
 title: Cassette Beasts Modding Guide
 description: A short guide for creating new modded content (mainly maps) for Cassette Beasts
+theme: just-the-docs
+url: https://lerycide.github.io/CBModdingGuide/
 nav_enabled: true
 color_scheme: dark
 
-url: https://lerycide.github.io/
+
