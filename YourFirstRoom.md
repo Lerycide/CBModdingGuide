@@ -32,7 +32,9 @@ While we could create our new map from scratch, it's far more economical to inst
 
 To follow along, on the file system dock search for `BasicHouseTemplate.tscn`. Right click > Duplicate, rename it to something new (like `InteriorRoom`, and select Duplicate. Clear the search bar, locate the new scene we just created, and move it to our mod folder (right click > Move to).
 
-{: .highlight } If possible, use scene inheritance instead of duplicating. To do so, instead of duplicating, choose New Inherited Scene, and save this new scene in our mod folder. This results in drastically lower file sizes and is more in-line with the modding guidelines since we're only adding in new things that are necessary. However, the disadvantage is we can't delete already existing nodes or reorder the node structure.
+{: .highlight }
+
+> If possible, use scene inheritance instead of duplicating. To do so, instead of duplicating, choose New Inherited Scene, and save this new scene in our mod folder. This results in drastically lower file sizes and is more in-line with the modding guidelines since we're only adding in new things that are necessary. However, the disadvantage is we can't delete already existing nodes or reorder the node structure.
 
 Open the new `InteriorRoom` scene, and double-check that this one is in our mod folder. We should be greeted by the following in the main screen / viewport:
 
