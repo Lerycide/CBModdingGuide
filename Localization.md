@@ -11,6 +11,8 @@ Even if we're only going to be working in one language, it's best to write the m
 
 It is generally not advisable to directly type in text in the Inspector when handling dialogues and the like, because it becomes tedious trying to track down a specific line of dialogue if we want to change it later. So instead let's make a separate `.csv` file for localization and store all the text there instead.
 
+{: .highlight }
+
 > I would suggest using LibreOffice Calc for this over Microsoft Excel, because Excel really thinks it's special and uses its own formatting for CSV files that can cause issues regarding importing.
 
 In the mod folder, create a new `.csv` file called `translations.csv` or whatever you want to call it. It just needs to have two columns, with the first row being `keys` and the second row being `en`. Then, on subsequent rows, the left column will be the key uniquely identifying a given string of text: this is what we put in the inspector or wherever else we need the text to appear in-game. Typically keys are in uppercase with no spaces, and prefixed with the mod's name so as to avoid conflicts with other mods. The right column (under `en`) will then be the actual text in English. As an example, after doing your first room, the table may look like this:

@@ -44,6 +44,8 @@ We can also take a look at what's already present in our Grid Map as an example,
 
 If we run this scene it will look like a platform surrounded by void. If you want them to feel more like a cave, you can look at example scenes, such as `WoodsCave1.tscn` or `MarshCave2.tscn`. We can also add in decorative elements such as stalagmites, fences, or train tracks as a layer above the floor.
 
+{: .highlight }
+
 > A small tip to make terrains look good is to add variations in elevation. Even as simple as having some of the floor be one tile higher can make a big difference. The image below has a visually more interesting landscape, and that's even before adding in the patches of light dirt and the decorative elements!
 >
 > ![](assets\03-bigger_variated.png)
@@ -68,6 +70,8 @@ It's not quite done yet, so we have to do a bit of tweaking to fix lighting issu
 There is also an option here for billboarding. If set to enabled, it will always face the camera. If set to Y-Billboard, it will try to face the camera, but not when you move up or down. For now, keep it disabled since we don't want these features.
 
 If you want to layer a sprite on top, sometimes it's not enough for one to have a higher translation `y` value; there may still be some camera angles where one would appear on top of the other. When this happens, you have to adjust the render priority, also under the flags. The one with the highest render priority will display on top; when there are two sprites with the same render priority whichever will be displayed on top is based on their distance from the camera.
+
+{: .highlight }
 
 >There is an alternate way of doing these through materials, and this is what's typically used instead due to how they're imported. Over in the inspector for the Sprite3D, right click on the texture property name itself (not the texture to its right), and select Copy Property. Scroll down and expand the geometry option. There is a material override property you will see. Click on what's next to it, which should say `[empty]` , and select `New Spatial Material`. Click this again to see the material in the inspector.
 >
@@ -119,6 +123,8 @@ Select the `WireFlag` node, and under the inspector put in a string value for th
 ## Spawners
 
 What's a cave without some monsters? Let's go add some naturally spawning ones. For the sake of organization, make a new `Spatial` node to the scene and rename it to `Spawners`. Add a child `Spawner` node to this; upon doing so, you'll have a rectangular region in which monsters can spawn. Move this around and change the bounds of this region to control the bounds in which monsters can spawn.
+
+{: .highlight }
 
 > As much as possible, make sure that this region does not intersect with any rigid body or liftable object. The game can sometimes force spawn a monster and delete those objects, which can be a problem if you're designing a puzzle that makes use of them.
 

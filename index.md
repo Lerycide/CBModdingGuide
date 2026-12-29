@@ -29,8 +29,9 @@ Open Godot and open the decompiled project folder. It will take a while to load,
 * Inside this `mods` folder should be a folder named `modjam_modguide`, and
   * Inside your mod folder there should be a mod metadata file, `metadata.tres` as well as its script file, `mod.gd`. There should also be another folder in it called `scene_injector`.
 
-
 Since we'll be focusing on adding new things into the game rather than editing already-existing files, any new thing we add in has to be put somewhere inside our mod folder; otherwise it won't be exported along with the mod.
+
+{: .highlight }
 
 >Optionally, you might want to keep save files separated, especially since opening any save file via the editor will mark it as cheated.  Go to Project > Project Settings > General > Config and set *Custom User Dir Name* to something. The game will now read save files from that folder, so you can copy over save files as necessary. Check the following link [from the wiki](https://wiki.cassettebeasts.com/wiki/Modding:Mod_User_Guide#Backing_up_save_files) regarding finding where the save files are stored.
 

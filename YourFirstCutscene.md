@@ -19,6 +19,8 @@ First add  `HumanNPC.tscn` into the scene and customize as you see fit. We will 
 
 Then add a `PlayerDetector.tscn` scene to the tree. Upon doing so, it will have a yellow warning symbol next to it in the scene tree; this detector requires a `CollisionShape` child node to function so let's add just that. In the Inspector, there is a *Shape* property that's empty. Make a new box shape, and adjust its size by dragging around the orange circles that appear. If you want them to be fixed along the grid, on the toolbar just above the viewport, select Transform > Configure Snap, and set Translate snap to 1, or if you want to be "pixel"-perfect, 0.125. Click Ok, then click on the magnet-looking icon tool two spots to to the left of this (it's called Use Snap). Click it again to disable snapping, but you can also hold Shift to achieve the same effect.
 
+{: .highlight }
+
 > If we want to move this one around, it's better to move `PlayerDetector` itself so that there won't be any offset issues by moving `CollisionShape` separately. If you have moved this instead, on the Inspector you can go to Transform and click the undo arrow for translation to revert it to (0, 0, 0).
 
 Make this box shape wide enough and put the NPC in the middle. For this tutorial, I'll make it so that the player home warp is also contained within, meaning we have to engage with this cutscene if we want to go home. Make sure this is tall enough that the player can't skip this cutscene by landing straight into the warp.
@@ -51,6 +53,8 @@ Cutscene
 ```
 
 The first child node tells this action who should be moving, and the second child node tells who should be followed/approached (in this case the player). View `GetNode` on the Inspector, and in the *Path* property click assign, then select the `HumanNPC` node.
+
+{: .highlight }
 
 > If you copy/paste any `GetNode` action nodes and then move them around, the path will start showing `../..` things, and this indicates that the path is broken since it operates on relative paths. So, assign this value again and manually navigate to the desired node.
 
@@ -167,6 +171,8 @@ This is getting out of hand now, so let's rename these `CheckConditionAction` no
 
 For each child `MessageDialogAction`, set the *Portrait* to the appropriate one corresponding to each partner (search for their internal names in the FileSystem dock to help with this), the *Title* to `KAYLEIGH_NAME`, `MEREDITH_NAME`, `FELIX_NAME`, `VIOLA_NAME`, `EUGENE_NAME`, `DOG_NAME`, or `SUNNY_NAME`, and then add audio and optionally the sfx. Yes this is a lot, but now that we did this we can just copy all of this over for future projects.
 
+{: .highlight }
+
 >You can also just copy a pre-built example, but it is a rite of passage at this point to experience the suffering from doing this manually the first time.
 
 Now, let's immediately start battle after this. Add a `BattleAction` as a child of `Cutscene`. In the Inspector, set *Result on Player Win* as Success and *Result on Player Loss* and *Result On Flee* as Failure. Also check *Disable Fleeing*.
@@ -191,6 +197,8 @@ There is an option to *Randomize Human Sprite* which randomizes sfx and appearan
 For `TapeConfig`, assign a *Form*, which is the species resource file, like `wyrmaw.tres`. If we leave *Moves Override* as empty, this tape will have the same moveset as a wild Wyrmaw tape, with no attributes in any of them. We can add moves to it as we see fit, by dragging into the array the resource files for the moves. Be aware, however, that the game does not check for compatibility, and the tapes are not limited to 16 slots.
 
 Some moves have unusual names, such as `hp_absorb` for Life Absorb, `resistance_lightning` for Grounded, and so on.
+
+{: .highlight }
 
 > Make sure you're adding in the move resource file and not the vfx file of the same name. This is a common cause of crashes when playtesting.
 
