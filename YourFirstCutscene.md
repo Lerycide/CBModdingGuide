@@ -58,7 +58,7 @@ If we playtest this scene, the NPC will approach the player character as soon as
 
 Next, we want this NPC to say something, so let's add a `MessageDialogAction` node as the second child of `Cutscene`. Over in the Inspector, in the *Messages* property we add in the text that this NPC will say. Again, smoke and mirrors, the NPC isn't actually "talking", if anything, it's the player detector "talking", and if you really think about it it's just a text box at the end of the day.
 
-If you haven't yet, set up the [localization file](Localization.md) just to make this less of a pain later on when the inevitable dialogue rewrite happens.
+If you haven't yet, set up the [localization file](Localization) just to make this less of a pain later on when the inevitable dialogue rewrite happens.
 
 Some other notable properties would be:
 
