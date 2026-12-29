@@ -1,5 +1,5 @@
 ---
-title: Displaying NPC Colors
+title: NPC Randomization
 layout: default
 parent: Miscellaneous
 ---
