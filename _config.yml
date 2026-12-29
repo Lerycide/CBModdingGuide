@@ -4,7 +4,22 @@ theme: just-the-docs
 url: https://lerycide.github.io/CBModdingGuide
 nav_enabled: true
 color_scheme: dark
+logo: "/assets/logo.png"
 
 callouts:
   highlight:
     color: blue
+
+nav_external_links:
+  - title: Download the Template
+    url: https://drive.google.com/drive/folders/1zhmu8fOmISu9nEhs7ZjBx4qBcuObK1Ds?usp=sharing
+    hide_icon: false
+    opens_in_new_tab: true
+   - title: Modding Guide (Wiki)
+    url: https://wiki.cassettebeasts.com/wiki/Modding:Modding
+    hide_icon: false
+    opens_in_new_tab: true
+   - title: Modding Jam Discord
+    url: https://discord.gg/wAx734jqWD
+    hide_icon: false
+    opens_in_new_tab: true
