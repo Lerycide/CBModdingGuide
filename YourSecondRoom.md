@@ -1,5 +1,4 @@
 ---
-id: your-second-room
 title: Your Second Room
 layout: default
 nav_order: 2

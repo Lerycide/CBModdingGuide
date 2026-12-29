@@ -1,8 +1,7 @@
 ---
-id: localization
 title: Localization
 layout: default
-parent: Miscellaneous
+nav_order: 4
 ---
 
 # Localization
