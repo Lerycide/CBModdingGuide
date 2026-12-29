@@ -1,5 +1,4 @@
 ---
-id: display-npc-colors
 title: Displaying NPC Colors
 layout: default
 parent: Miscellaneous
