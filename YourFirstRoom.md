@@ -2,7 +2,7 @@
 id: your-first-room
 title: Your First Room
 layout: default
-nav_order: -1
+nav_order: 1
 ---
 
 # Your First Room

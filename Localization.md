@@ -2,7 +2,7 @@
 id: localization
 title: Localization
 layout: default
-nav_order: -3
+parent: Miscellaneous
 ---
 
 # Localization

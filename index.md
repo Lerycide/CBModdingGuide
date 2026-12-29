@@ -5,6 +5,8 @@ layout: default
 nav_order: 0
 ---
 
+# Cassette Beasts Modding Guide
+
 This guide is mainly catered towards creating new content (specifically adding new maps/areas/rooms to explore) along with some extra things you can add to them, though some of the concepts discussed here can also carry over to general modding principles. In particular, this is catered towards guiding newer modders towards the unofficial modding jam that I host. We'll limit the scope of this guide mainly to focus on foundations and ideas rather than getting lost in the details regarding implementation. No coding knowledge is required to follow along.
 
 Make sure to have everything set up first. Check the [guide from the Cassette Beasts wiki](https://wiki.cassettebeasts.com/wiki/Modding:Mod_Developer_Guide#Creating_your_mods) on how to do so. Now, because we're adding new content to the game, we need a way to get to said new content. Here are a couple ways to do so:

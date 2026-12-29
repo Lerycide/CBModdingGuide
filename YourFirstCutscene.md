@@ -1,6 +1,8 @@
 ---
 id: your-first-cutscene
 title: Your First Cutscene
+layout: default
+nav_order: 3
 ---
 
 # Your First Cutscene

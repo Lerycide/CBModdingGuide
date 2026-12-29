@@ -2,7 +2,7 @@
 id: your-second-room
 title: Your Second Room
 layout: default
-nav_order: -2
+nav_order: 2
 ---
 
 # Your Second Room
