@@ -208,7 +208,7 @@ func _on_node_added(node: Node):
 
 ## File Injection
 
-This is principally similar to scene injection but is done very differently. It works especially well for `.tres` resource files such as monster forms or moves, is to keep them loaded into memory and directly change these files. This takes advantage of the built-in `Datatables` class in the decomp. This is a script that caches a whole directory of files and stores them into memory, and whenever the game needs to reference these files it will use whatever was already cached.
+This is principally similar to scene injection but is done very differently. It works especially well for `.tres` resource files such as monster forms or moves We keep these resource files loaded into memory and directly change them in memory. This takes advantage of the built-in `Datatables` class in the decomp, which caches a whole directory of files into memory, and whenever the game needs to reference these files it will use whatever was already cached rather than load the file directly.
 
 We can take advantage of this by using the fact that `Datatable` objects are basically dictionaries, and dictionaries are mutable in GDScript, and dictionary assigning is reference-based, meaning if we have a dictionary and assign it to both `var_x` and `var_y`, if we modify `var_y` this will also be reflected in `var_x`.
 
