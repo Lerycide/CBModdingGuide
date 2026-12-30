@@ -52,7 +52,7 @@ There are downsides to this approach, of course:
 ## Script/Class Patching
 
 {: .highlight }
-> This is more well-known as class patching because this is necessary for scripts that use `class_name`, but this also extends to most scripts in general, so script patching is a more appropriate name.
+> This is more well-known as class patching because this is necessary for scripts that use `class_name`, but this also applies to most scripts in general, so script patching is a more appropriate name.
 
 This specific formatting of doing class patching probably originated from Yukitty's mod utils, and while this mod does its own patching method, it's worth learning how to do this directly.
 
@@ -134,7 +134,7 @@ func init_content():
 	BattlePatch.patch()
 ```
 
-Some AutoLoad scripts still will refuse to cooperate, and in that case we have to find another way to achieve what we want to do or give up on it. AutoLoads are loaded first as the game is booted, usually before mods and DLC are loaded, so it is quite unlikely that we will be able to change these. But it is still possible sometimes, though that usually means `take_over_path` will also not work for those cases.
+Some AutoLoad scripts still will refuse to cooperate, and in that case we have to find another way to achieve what we want to do or give up on it. AutoLoads are loaded first as the game is booted, usually before mods and DLC are loaded, so it is quite unlikely that we will be able to change these. But it is still possible sometimes, though that usually means `take_over_path` will also not work if we need to replace resources loaded by the AutoLoad.
 
 ## Scene Injection
 
@@ -208,9 +208,9 @@ func _on_node_added(node: Node):
 
 ## File Injection
 
-This is principally similar to scene injection but is done very differently. It works especially well for `.tres` resource files such as monster forms or moves We keep these resource files loaded into memory and directly change them in memory. This takes advantage of the built-in `Datatables` class in the decomp, which caches a whole directory of files into memory, and whenever the game needs to reference these files it will use whatever was already cached rather than load the file directly.
+This is principally similar to scene injection but is done very differently. It works especially well for `.tres` resource files such as monster forms or moves We keep these resource files loaded into memory and directly change them in memory. This takes advantage of the built-in `Datatables` class in the decomp, which caches a whole directory of files into memory, and whenever the game needs to reference these files it will instead use whatever was already cached.
 
-We can take advantage of this by using the fact that `Datatable` objects are basically dictionaries, and dictionaries are mutable in GDScript, and dictionary assigning is reference-based, meaning if we have a dictionary and assign it to both `var_x` and `var_y`, if we modify `var_y` this will also be reflected in `var_x`.
+`Datatable` objects are basically dictionaries, and dictionaries are mutable in GDScript, meaning if we have a dictionary and assign it to both `var_x` and `var_y`, if we modify `var_y` this will also be reflected in `var_x`.
 
 First, if it isn't yet, somewhere in `init_content` we call `Datatables` to the folder where we want to make changes. As an example, suppose I want to nerf Khepri, because that abomination deserves it. `khepri.tres` is the monster species resource file which stores its base stats. This is in the folder `res://data/monster_forms`, so in our mod's metadata file we do something like this:
 
@@ -227,7 +227,7 @@ Doing this loads all files in  `res://data/monster_forms/` into the cache stored
 
 Magikrab is somewhat awkward because it's on its own separate folder, `res://data/monster_forms_secret/`, so that requires doing this whole thing again just for one monster.
 
-Moves are a lot harder to work with because some monster forms reference moves such as when included in their level-up moveset as a sub-resource (such as when they learn this move alongside a new move slot) It won't necessarily update those when we make changes, as they're one layer too deep. So what we have to do is modify the moves first via the same method, then modify the monsters, then finally do something like this:
+Moves have an extra caveat because some monster forms reference moves such as when included in their level-up moveset as a sub-resource (such as when they learn this move alongside a new move slot). It won't necessarily update those when we make changes, as they're one layer too deep in the resource nesting. So we have to modify the moves first via the same method, then modify the monsters, then finally do something like this:
 
 ```gdscript
 for form in monster_forms:
